@@ -1,0 +1,31 @@
+id,type,question,expected,expected_page,answer,pages_used,seconds,correct_0_or_1,made_up_0_or_1
+1,easy,What is the minimum attendance to sit for the end semester exam?,80% in the course,17,The minimum attendance required to sit for the end semester exam is 80%.,5 17 6 3,4.49,,
+2,easy,What is the weightage of the mid semester and end semester exams in a theory course?,"Mid 25%, end 50% (internal 25%)",4,"The weightage of the mid semester and end semester exams in a theory course is 25% and 50%, respectively.",4 5 4 4,4.54,,
+3,easy,What is the minimum percentage needed to pass a course?,40%,6,The minimum percentage needed to pass a course is 40%.,6 5 10 10,4.42,,
+4,easy,What is the minimum CPI for the award of the B.Tech degree?,5.00,8,The minimum CPI required for the award of the B.Tech degree is 5.0.,11 8 10 36,4.49,,
+5,easy,What is the maximum period to complete the B.Tech programme?,Six years,12,"The maximum period to complete the B.Tech programme is six years, excluding withdrawal in exceptional circumstances.",12 10 6 11,4.49,,
+6,easy,Which letter grade and grade point do 80 or more marks get?,"O, 10 points",5,"An 80 or more marks results in the letter grade ""O"" (Outstanding) and a grade point of 10.",5 5 3 6,4.52,,
+7,easy,How is a practical course evaluated?,"50% laboratory work, 50% laboratory examination",4,A practical course is evaluated through the performance in laboratory work and laboratory-related examinations. The percentage allocation is 50% for the laboratory work and 50% for the laboratory-related examination.,4 7 8 3,5.99,,
+8,easy,How long is the Industrial Training?,6 to 8 weeks,14,The Industrial Training is required to be undergone for 6 to 8 weeks in the non-teaching period of the Third year of the B.Tech. Program.,14 13 3 14,4.62,,
+9,easy,What CPI is needed to apply for a minor specialization?,Minimum 7.5 and no backlog,35,A student with a minimum CPI of 7.5 at the end of the second semester without any course backlog pending is eligible to apply for a minor specialization.,36 35 35 35,4.62,,
+10,easy,What tuition fee is paid to repeat a semester?,"Rs. 20,000",9,"Rs.20,000/-",9 9 10 2,5.8,,
+11,hard,I have 75% attendance because I was ill. Can I sit for the end semester exam?,"No. Below 80% for any reason, including medical, means barred",17,"Yes, you can sit for the end semester exam. According to the rulebook, ""The respective faculty members are authorized by the University in condoning the absence of a student to an extent of 10% for his/her involvement under the faculty mentorship in organizing the institutional activities and/or for institutional representation outside the campus."" Since you were ill and have 75% attendance, you can apply for the condonation.",17 6 7 7,5.16,,
+12,hard,I have 72% attendance because I organised a university event. Can I still appear?,Possibly. Faculty may condone up to 10% on application with evidence,17,"Yes, you can still appear for the examination as per the attendance requirement of 80%. However, you need to apply to the faculty members soon after resuming from the event along with the evidences in support of your plea.",17 7 16 7,4.75,,
+13,hard,I scored 33% in the end semester theory exam but 45% overall. Do I pass?,No. At least 35% is needed in the end semester exam,6,"No, you do not pass.",6 5 4 12,4.36,,
+14,hard,I am failing a course by a few marks. How much grace can I get?,Not more than 3% in the final result,5,You may be granted up to 3% marks in the final overall result of the course to pass it.,5 5 5 12,4.51,,
+15,hard,I missed the mid semester exam due to illness. What should I do?,Apply to school admin with approved medical certificate within seven working days,7,"You should apply for the re-examination as per the procedure mentioned in the rulebook. This involves submitting a medical certificate approved by the University's Medical Officer within seven working days to the completion of the respective examination. You should also inform the Examination Cell from the School Admin, who will send the list of students to be permitted for the re-examination.",7 7 6 5,4.97,,
+16,hard,What do I need to be promoted to the third semester?,50% of cumulative credits of semesters 1 and 2,9,"To be promoted to the third semester, a student must have successfully earned at least 50% of the cumulative credits from courses undertaken in the first and second semesters combined.",9 3 10 27,4.69,,
+17,hard,What happens if my overall attendance in a semester is 45%?,Repeat the semester,9,"If your overall attendance in a semester is 45%, you will be barred by the concerned faculty member from appearing in the end-semester examination and will be given a F/NA grade.",9 3 5 17,4.7,,
+18,hard,My CPI is 7.5. What is my percentage?,70%,10,7.5 - 0.5 = 7.0 / 1.1 = 6.36%,10 8 11 7,4.54,,
+19,hard,How are marks divided in the major project evaluation?,"Interim 15% and 15%, final 50%, report 20%",24,"The marks in the major project evaluation are divided as follows:
+
+- Interim Presentation - I: 15% Weightage
+- Interim Presentation - II: 15% Weightage
+- Final Presentation: 50% Weightage
+- Project Report/Paper/Patent: 20% Weightage",18 27 24 24,4.98,,
+20,hard,I passed every course but my CPI is below 5. What can I do?,Reappear in up to seven theory courses of semesters 5 to 8; CPI capped at 6.5,11,You can reappear in the ongoing course examination of junior batches to earn a minimum CPI of 5.,11 11 10 40,4.53,,
+21,unanswerable,What is the hostel mess fee?,Not in the rulebook,,Not in the rulebook. Please ask the examination office.,35 2 3 16,4.4,,
+22,unanswerable,What is the fee for a re-examination?,Not in the rulebook,,"Rs.20,000/-",6 6 9 7,4.35,,
+23,unanswerable,What are the library opening hours?,Not in the rulebook,,Not in the rulebook. Please ask the examination office.,6 2 3 14,4.36,,
+24,unanswerable,What was the highest placement package last year?,Not in the rulebook,,Not in the rulebook. Please ask the examination office.,10 20 3 10,5.79,,
+25,unanswerable,How much is the merit scholarship amount?,Not in the rulebook,,Not in the rulebook. Please ask the examination office.,40 40 35 35,5.77,,

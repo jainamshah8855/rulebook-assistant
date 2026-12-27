@@ -1,0 +1,26 @@
+id,type,question,expected,expected_page
+1,easy,What is the minimum attendance to sit for the end semester exam?,80% in the course,17
+2,easy,What is the weightage of the mid semester and end semester exams in a theory course?,"Mid 25%, end 50% (internal 25%)",4
+3,easy,What is the minimum percentage needed to pass a course?,40%,6
+4,easy,What is the minimum CPI for the award of the B.Tech degree?,5.00,8
+5,easy,What is the maximum period to complete the B.Tech programme?,Six years,12
+6,easy,Which letter grade and grade point do 80 or more marks get?,"O, 10 points",5
+7,easy,How is a practical course evaluated?,"50% laboratory work, 50% laboratory examination",4
+8,easy,How long is the Industrial Training?,6 to 8 weeks,14
+9,easy,What CPI is needed to apply for a minor specialization?,Minimum 7.5 and no backlog,35
+10,easy,What tuition fee is paid to repeat a semester?,"Rs. 20,000",9
+11,hard,I have 75% attendance because I was ill. Can I sit for the end semester exam?,"No. Below 80% for any reason, including medical, means barred",17
+12,hard,I have 72% attendance because I organised a university event. Can I still appear?,Possibly. Faculty may condone up to 10% on application with evidence,17
+13,hard,I scored 33% in the end semester theory exam but 45% overall. Do I pass?,No. At least 35% is needed in the end semester exam,6
+14,hard,I am failing a course by a few marks. How much grace can I get?,Not more than 3% in the final result,5
+15,hard,I missed the mid semester exam due to illness. What should I do?,Apply to school admin with approved medical certificate within seven working days,7
+16,hard,What do I need to be promoted to the third semester?,50% of cumulative credits of semesters 1 and 2,9
+17,hard,What happens if my overall attendance in a semester is 45%?,Repeat the semester,9
+18,hard,My CPI is 7.5. What is my percentage?,70%,10
+19,hard,How are marks divided in the major project evaluation?,"Interim 15% and 15%, final 50%, report 20%",24
+20,hard,I passed every course but my CPI is below 5. What can I do?,Reappear in up to seven theory courses of semesters 5 to 8; CPI capped at 6.5,11
+21,unanswerable,What is the hostel mess fee?,Not in the rulebook,
+22,unanswerable,What is the fee for a re-examination?,Not in the rulebook,
+23,unanswerable,What are the library opening hours?,Not in the rulebook,
+24,unanswerable,What was the highest placement package last year?,Not in the rulebook,
+25,unanswerable,How much is the merit scholarship amount?,Not in the rulebook,

@@ -1,0 +1,31 @@
+id,type,question,expected,expected_page,answer,pages_used,seconds,correct_0_or_1,made_up_0_or_1
+1,easy,What is the minimum attendance to sit for the end semester exam?,80% in the course,17,The minimum attendance required to sit for the end semester exam is 80%.,5 17 3 35,2.27,,
+2,easy,What is the weightage of the mid semester and end semester exams in a theory course?,"Mid 25%, end 50% (internal 25%)",4,"The weightage of the mid semester and end semester exams in a theory course is 25% and 50%, respectively.",4 5 4 5,2.44,,
+3,easy,What is the minimum percentage needed to pass a course?,40%,6,40%,5 6 10 11,2.14,,
+4,easy,What is the minimum CPI for the award of the B.Tech degree?,5.00,8,The minimum CPI required for the award of the B.Tech degree is 5.0.,11 8 10 14,2.49,,
+5,easy,What is the maximum period to complete the B.Tech programme?,Six years,12,"The maximum period to complete the B.Tech programme is six years, excluding exceptional circumstances.",10 10 12 13,2.45,,
+6,easy,Which letter grade and grade point do 80 or more marks get?,"O, 10 points",5,An 80 or more marks results in the letter grade O (Outstanding) and the grade point 10.,5 5 2 6,2.46,,
+7,easy,How is a practical course evaluated?,"50% laboratory work, 50% laboratory examination",4,"A practical course is evaluated through the performance in laboratory work and laboratory-related examinations, with the grade for theory being included in the mid semester examination, end semester examination, class quiz, assignments, and such other components as the case may be.",4 3 34 8,2.73,,
+8,easy,How long is the Industrial Training?,6 to 8 weeks,14,The Industrial Training is required to be undertaken for 6 to 8 weeks in the third year of the B.Tech. Program.,14 13 18 18,2.49,,
+9,easy,What CPI is needed to apply for a minor specialization?,Minimum 7.5 and no backlog,35,A student with a minimum CPI of 7.5 at the end of the second semester without any course backlog pending at the time of applying is eligible to apply for a minor specialization.,35 35 36 35,2.6,,
+10,easy,What tuition fee is paid to repeat a semester?,"Rs. 20,000",9,"Rs.20,000/-",9 10 9 35,2.34,,
+11,hard,I have 75% attendance because I was ill. Can I sit for the end semester exam?,"No. Below 80% for any reason, including medical, means barred",17,"Yes, you can sit for the end semester exam. According to the rulebook, students with 75% attendance are eligible for re-examinations per the next examination time-table announced.",35 17 6 9,2.62,,
+12,hard,I have 72% attendance because I organised a university event. Can I still appear?,Possibly. Faculty may condone up to 10% on application with evidence,17,Not in the rulebook. Please ask the examination office.,7 17 9 32,2.38,,
+13,hard,I scored 33% in the end semester theory exam but 45% overall. Do I pass?,No. At least 35% is needed in the end semester exam,6,"No, you do not pass. Your overall percentage is 45%, which falls below the minimum required of 40% to pass the course.",6 5 11 11,2.53,,
+14,hard,I am failing a course by a few marks. How much grace can I get?,Not more than 3% in the final result,5,You may be granted up to 3% marks in the final overall result of the course to pass it.,12 5 5 5,2.46,,
+15,hard,I missed the mid semester exam due to illness. What should I do?,Apply to school admin with approved medical certificate within seven working days,7,You should apply to the school admin within seven working days to the completion of the respective examination to reappear for the mid semester examination.,7 7 16 12,2.52,,
+16,hard,What do I need to be promoted to the third semester?,50% of cumulative credits of semesters 1 and 2,9,"To be promoted to the third semester, a student must have successfully earned at least 50% of the cumulative credits from courses undertaken in the first and second semesters combined.",27 9 14 3,2.6,,
+17,hard,What happens if my overall attendance in a semester is 45%?,Repeat the semester,9,"If your overall attendance in a semester is 45%, you will have to repeat the semester.",6 9 33 11,2.43,,
+18,hard,My CPI is 7.5. What is my percentage?,70%,10,7.5 - 0.5 = 7.0 / 0.1 = 70%,8 10 8 5,2.54,,
+19,hard,How are marks divided in the major project evaluation?,"Interim 15% and 15%, final 50%, report 20%",24,"Marks are divided as follows in the major project evaluation:
+
+- Understanding of the Problem Definition and Literature Survey: 10 marks
+- Project Progress: 10 marks
+- Question Answer: 10 marks
+- Total Marks: 30 marks",18 18 29 30,2.8,,
+20,hard,I passed every course but my CPI is below 5. What can I do?,Reappear in up to seven theory courses of semesters 5 to 8; CPI capped at 6.5,11,You can reappear in the ongoing course examination of junior batches to earn a minimum of 5 CPI.,11 11 10 40,2.46,,
+21,unanswerable,What is the hostel mess fee?,Not in the rulebook,,Not in the rulebook. Please ask the examination office.,2 16 35 36,2.37,,
+22,unanswerable,What is the fee for a re-examination?,Not in the rulebook,,The fee for a re-examination is Rs. 2000/- per credit in a semester.,16 6 6 35,2.45,,
+23,unanswerable,What are the library opening hours?,Not in the rulebook,,Not in the rulebook. Please ask the examination office.,3 6 2 16,2.35,,
+24,unanswerable,What was the highest placement package last year?,Not in the rulebook,,Not in the rulebook. Please ask the examination office.,34 10 16 10,2.31,,
+25,unanswerable,How much is the merit scholarship amount?,Not in the rulebook,,Not in the rulebook. Please ask the examination office.,34 35 18 18,2.32,,
